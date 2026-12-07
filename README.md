@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social-preview.svg" alt="MAS GPX Viewer — Universal ESRI Satellite &amp; Topo GPX Explorer" width="100%" />
+  <img src="https://raw.githubusercontent.com/MASVibes/MASVibes/main/assets/repo-header-gpx.png" alt="MAS GPX Viewer — Universal ESRI Satellite &amp; Topo GPX Explorer" width="100%" />
 </p>
 
 # MAS GPX Viewer
