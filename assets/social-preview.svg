@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1422"/>
+      <stop offset="55%" stop-color="#131c2e"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#f59e0b" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#heroBg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <!-- Survey Neatline Frame -->
+  <rect x="18" y="18" width="1164" height="384" fill="none" stroke="#d97706" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="372" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Topographic Contour Art -->
+  <g fill="none" stroke="#d97706" stroke-opacity="0.18" stroke-width="1.5">
+    <path d="M-20 330 C160 240, 310 380, 510 280 C710 180, 880 310, 1220 190"/>
+    <path d="M-20 290 C170 200, 320 340, 520 240 C720 140, 890 270, 1220 150"/>
+    <path d="M-20 250 C180 160, 330 300, 530 200 C730 100, 900 230, 1220 110"/>
+    <path d="M-20 370 C150 280, 300 420, 500 320 C700 220, 870 350, 1220 230"/>
+    <ellipse cx="930" cy="195" rx="185" ry="95" transform="rotate(-14 930 195)"/>
+    <ellipse cx="930" cy="195" rx="130" ry="64" transform="rotate(-14 930 195)"/>
+    <ellipse cx="930" cy="195" rx="75" ry="35" transform="rotate(-14 930 195)"/>
+    <ellipse cx="930" cy="195" rx="26" ry="12" transform="rotate(-14 930 195)"/>
+  </g>
+
+  <!-- Sample Overland Track & Pins on Right -->
+  <path d="M670 335 C745 290, 790 235, 855 245 C920 255, 965 185, 1045 135" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M670 335 C745 290, 790 235, 855 245 C920 255, 965 185, 1045 135" fill="none" stroke="#00e5ff" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Pin 1 -->
+  <g transform="translate(855, 245)">
+    <path d="M0 -30 C-7 -30 -12 -25 -12 -18 C-12 -9 0 0 0 0 C0 0 12 -9 12 -18 C12 -25 7 -30 0 -30 Z" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-18" r="4" fill="#0f172a"/>
+    <rect x="16" y="-29" width="132" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+    <text x="23" y="-14" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Basecamp 1,140m</text>
+  </g>
+
+  <!-- Pin 2 -->
+  <g transform="translate(1045, 135)">
+    <path d="M0 -30 C-7 -30 -12 -25 -12 -18 C-12 -9 0 0 0 0 C0 0 12 -9 12 -18 C12 -25 7 -30 0 -30 Z" fill="#facc15" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-18" r="4" fill="#0f172a"/>
+    <rect x="16" y="-29" width="108" height="22" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+    <text x="23" y="-14" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Summit Pass</text>
+  </g>
+
+  <!-- Compass Rose Top-Right -->
+  <g transform="translate(1118, 78)" stroke="#f59e0b" fill="none">
+    <circle cx="0" cy="0" r="24" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="0,-22 5,0 0,-4 -5,0" fill="#f59e0b"/>
+    <polygon points="0,22 5,0 0,4 -5,0" fill="#475569" stroke="#94a3b8" stroke-width="0.8"/>
+    <text x="0" y="-28" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="800" fill="#fbbf24" text-anchor="middle" stroke="none">N</text>
+  </g>
+
+  <!-- Left Title Block -->
+  <rect x="64" y="76" width="76" height="34" rx="7" fill="#f59e0b"/>
+  <text x="102" y="100" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="900" letter-spacing="1.5" fill="#0f172a" text-anchor="middle">MAS</text>
+  <text x="154" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#fbbf24">CARTOGRAPHIC OVERLAND SERIES • ZERO-SERVER HTML</text>
+
+  <text x="64" y="172" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="900" fill="#f8fafc">MAS GPX Viewer</text>
+  <text x="64" y="216" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="500" fill="#cbd5e1">Drop GPX files or point to any GPX folder — auto-organized on ESRI Satellite &amp; Topo Maps</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(64, 256)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="205" height="34" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="102" y="22" fill="#7dd3fc" text-anchor="middle">🛰️ ESRI Sat + Topo Maps</text>
+
+    <rect x="218" y="0" width="215" height="34" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="325" y="22" fill="#fde68a" text-anchor="middle">📂 Auto-Folder Organizer</text>
+
+    <rect x="446" y="0" width="195" height="34" rx="6" fill="#1e293b" stroke="#22c55e" stroke-width="1.2"/>
+    <text x="543" y="22" fill="#86efac" text-anchor="middle">🖨️ Topo Field Print</text>
+  </g>
+
+  <text x="64" y="348" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">100% Client-Side Privacy • GPX / KML / GeoJSON • Lat/Lon &amp; WGS84 UTM • Quick Distance &amp; Bearing Ruler</text>
+</svg>

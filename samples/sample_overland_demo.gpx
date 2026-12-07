@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="MAS GPX Viewer Sample" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>MAS Sample Desert &amp; Ridge Reconnaissance</name>
+    <desc>Sample GPX file demonstrating waypoints, elevations, and an overland track in MAS GPX Viewer.</desc>
+    <time>2026-02-14T08:00:00Z</time>
+  </metadata>
+  <wpt lat="21.700310" lon="53.263870">
+    <ele>112.0</ele>
+    <name>Trailhead Junction (KT-133)</name>
+    <desc>Northern desert trailhead &amp; tire deflation point</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="21.393740" lon="54.066650">
+    <ele>290.0</ele>
+    <name>Star Dune Crest (218m Prominence)</name>
+    <desc>High slipface overlook above sabkha corridor</desc>
+    <sym>Summit</sym>
+  </wpt>
+  <wpt lat="20.705500" lon="54.732300">
+    <ele>94.0</ele>
+    <name>Eastern Oasis Spring Camp</name>
+    <desc>Freshwater reed spring &amp; overnight desert bivouac</desc>
+    <sym>Campground</sym>
+  </wpt>
+  <trk>
+    <name>Desert Ridge Traverse (Sample Track)</name>
+    <trkseg>
+      <trkpt lat="21.700310" lon="53.263870"><ele>112</ele></trkpt>
+      <trkpt lat="21.625000" lon="53.440000"><ele>128</ele></trkpt>
+      <trkpt lat="21.540000" lon="53.685000"><ele>145</ele></trkpt>
+      <trkpt lat="21.462000" lon="53.890000"><ele>164</ele></trkpt>
+      <trkpt lat="21.393740" lon="54.066650"><ele>215</ele></trkpt>
+      <trkpt lat="21.210000" lon="54.245000"><ele>142</ele></trkpt>
+      <trkpt lat="21.025000" lon="54.420000"><ele>118</ele></trkpt>
+      <trkpt lat="20.860000" lon="54.595000"><ele>105</ele></trkpt>
+      <trkpt lat="20.705500" lon="54.732300"><ele>94</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
